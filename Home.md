@@ -1,0 +1,3 @@
+Welcome to the webbserverprojekt-blogg wiki!
+2019-02-07
+Idag har jag disskuterat upplägget av sidan samt börjat skapa det grundläggande sakerna som databasen och views map med några slimfiler. Även skapat en css fil. Detta har fungerat bra men hade behövt skissa och skapa fler diagram innan jag började för att underlätta skapandet av sidan och hade pga detta svårt att börja själva kodandet idag. Nästa gång ska jag troligtvis skapa fler diagram och skisser och garanterat börja koda på riktigt.
